@@ -38,7 +38,7 @@
                            "id":  "334731",
                            "uuid":  "a21winmltx1h9oiwqtfditkut",
                            "teamId":  "bsk",
-                           "matches":  12,
+                           "matches":  13,
                            "name":  "E. Shomurodov",
                            "goals":  9,
                            "assists":  0,
@@ -67,6 +67,17 @@
                            "position":  "Attacker"
                        },
                        {
+                           "photoUrl":  "https://secure.cache.images.core.optasports.com/soccer/players/150x150/uuid_6kicom9a3lzp49urle78bevl6.png",
+                           "id":  "501819",
+                           "uuid":  "6kicom9a3lzp49urle78bevl6",
+                           "teamId":  "fb",
+                           "matches":  11,
+                           "name":  "M. Greenwood",
+                           "goals":  8,
+                           "assists":  4,
+                           "position":  "Attacker"
+                       },
+                       {
                            "photoUrl":  "https://secure.cache.images.core.optasports.com/soccer/players/150x150/uuid_757f9x11lzcug3d6sn39d85wp.png",
                            "id":  "412273",
                            "uuid":  "757f9x11lzcug3d6sn39d85wp",
@@ -84,17 +95,6 @@
                            "teamId":  "goz",
                            "matches":  12,
                            "name":  "Juan",
-                           "goals":  7,
-                           "assists":  0,
-                           "position":  "Attacker"
-                       },
-                       {
-                           "photoUrl":  "https://secure.cache.images.core.optasports.com/soccer/players/150x150/uuid_6kicom9a3lzp49urle78bevl6.png",
-                           "id":  "501819",
-                           "uuid":  "6kicom9a3lzp49urle78bevl6",
-                           "teamId":  "fb",
-                           "matches":  11,
-                           "name":  "M. Greenwood",
                            "goals":  7,
                            "assists":  0,
                            "position":  "Attacker"
@@ -151,7 +151,7 @@
                            "matches":  11,
                            "name":  "İrfan Can Kahveci",
                            "goals":  5,
-                           "assists":  3,
+                           "assists":  4,
                            "position":  "Attacker"
                        },
                        {
@@ -181,7 +181,7 @@
                            "id":  "609086",
                            "uuid":  "k23exoxg1u76w0qaxc9gdpm",
                            "teamId":  "bsk",
-                           "matches":  10,
+                           "matches":  11,
                            "name":  "Bertuğ Yıldırım",
                            "goals":  4,
                            "assists":  0,
@@ -210,14 +210,14 @@
                            "position":  "Attacker"
                        },
                        {
-                           "photoUrl":  "https://secure.cache.images.core.optasports.com/soccer/players/150x150/uuid_1czk5wkuu6ahu3ytu2or8276d.png",
-                           "id":  "273848",
-                           "uuid":  "1czk5wkuu6ahu3ytu2or8276d",
-                           "teamId":  "rize",
+                           "photoUrl":  "https://secure.cache.images.core.optasports.com/soccer/players/150x150/uuid_6za0ff4heyibetetkgor24xuy.png",
+                           "id":  "533686",
+                           "uuid":  "6za0ff4heyibetetkgor24xuy",
+                           "teamId":  "fb",
                            "matches":  13,
-                           "name":  "Q. Laçi",
+                           "name":  "Oğuz Aydın",
                            "goals":  4,
-                           "assists":  0,
+                           "assists":  5,
                            "position":  "Attacker"
                        }
                    ],
@@ -260,7 +260,7 @@
                            "id":  "462387",
                            "uuid":  "2z9h8lozjzxk4ah6ysho9hotl",
                            "teamId":  "fb",
-                           "matches":  12,
+                           "matches":  13,
                            "name":  "Kerem Aktürkoğlu",
                            "goals":  0,
                            "assists":  5,
@@ -271,9 +271,9 @@
                            "id":  "533686",
                            "uuid":  "6za0ff4heyibetetkgor24xuy",
                            "teamId":  "fb",
-                           "matches":  12,
+                           "matches":  13,
                            "name":  "Oğuz Aydın",
-                           "goals":  0,
+                           "goals":  4,
                            "assists":  5,
                            "position":  "Midfielder"
                        },
@@ -311,6 +311,17 @@
                            "position":  "Midfielder"
                        },
                        {
+                           "photoUrl":  "https://secure.cache.images.core.optasports.com/soccer/players/150x150/uuid_e0tqievwgo1fq8xlnqrxs6ymt.png",
+                           "id":  "235287",
+                           "uuid":  "e0tqievwgo1fq8xlnqrxs6ymt",
+                           "teamId":  "fb",
+                           "matches":  11,
+                           "name":  "İrfan Can Kahveci",
+                           "goals":  5,
+                           "assists":  4,
+                           "position":  "Midfielder"
+                       },
+                       {
                            "photoUrl":  "https://secure.cache.images.core.optasports.com/soccer/players/150x150/uuid_8qwpdf5jof7o6yy47v6iv11hx.png",
                            "id":  "155109",
                            "uuid":  "8qwpdf5jof7o6yy47v6iv11hx",
@@ -318,6 +329,17 @@
                            "matches":  12,
                            "name":  "L. Trossard",
                            "goals":  0,
+                           "assists":  4,
+                           "position":  "Midfielder"
+                       },
+                       {
+                           "photoUrl":  "https://secure.cache.images.core.optasports.com/soccer/players/150x150/uuid_6kicom9a3lzp49urle78bevl6.png",
+                           "id":  "501819",
+                           "uuid":  "6kicom9a3lzp49urle78bevl6",
+                           "teamId":  "fb",
+                           "matches":  11,
+                           "name":  "M. Greenwood",
+                           "goals":  8,
                            "assists":  4,
                            "position":  "Midfielder"
                        },
@@ -377,17 +399,6 @@
                            "position":  "Midfielder"
                        },
                        {
-                           "photoUrl":  "https://secure.cache.images.core.optasports.com/soccer/players/150x150/uuid_e0tqievwgo1fq8xlnqrxs6ymt.png",
-                           "id":  "235287",
-                           "uuid":  "e0tqievwgo1fq8xlnqrxs6ymt",
-                           "teamId":  "fb",
-                           "matches":  11,
-                           "name":  "İrfan Can Kahveci",
-                           "goals":  5,
-                           "assists":  3,
-                           "position":  "Midfielder"
-                       },
-                       {
                            "photoUrl":  "https://secure.cache.images.core.optasports.com/soccer/players/150x150/uuid_2hi30w7qgazab2sp9ksw9neju.png",
                            "id":  "651631",
                            "uuid":  "2hi30w7qgazab2sp9ksw9neju",
@@ -414,7 +425,7 @@
                            "id":  "497061",
                            "uuid":  "4ltvjt9dqev404usxh77w0dwq",
                            "teamId":  "fb",
-                           "matches":  12,
+                           "matches":  13,
                            "name":  "Levent Mercan",
                            "goals":  0,
                            "assists":  3,
@@ -430,17 +441,6 @@
                            "goals":  9,
                            "assists":  3,
                            "position":  "Midfielder"
-                       },
-                       {
-                           "photoUrl":  "https://secure.cache.images.core.optasports.com/soccer/players/150x150/uuid_8qgbxff7xlg0zjtyees7ljljp.png",
-                           "id":  "79495",
-                           "uuid":  "8qgbxff7xlg0zjtyees7ljljp",
-                           "teamId":  "fb",
-                           "matches":  12,
-                           "name":  "R. Lukaku",
-                           "goals":  0,
-                           "assists":  3,
-                           "position":  "Midfielder"
                        }
                    ],
     "teamStats":  [
@@ -450,21 +450,21 @@
                           "redCards":  1,
                           "penaltiesWon":  1,
                           "penaltiesTotal":  3,
-                          "goalsScored":  31,
+                          "goalsScored":  34,
                           "goalsConceded":  12,
-                          "cleanSheets":  6,
-                          "possessionAvg":  56.1,
-                          "shotsOnTargetAvg":  6.6,
-                          "totalShotsAvg":  16,
+                          "cleanSheets":  7,
+                          "possessionAvg":  57.2,
+                          "shotsOnTargetAvg":  6.8,
+                          "totalShotsAvg":  16.9,
                           "hitWoodwork":  7,
                           "saves":  7,
                           "freeKickGoals":  0,
-                          "headerGoals":  2,
-                          "outsideBoxGoals":  7,
-                          "cornersAvg":  5.4,
-                          "successfulCrossesAvg":  4.6,
-                          "successfulPassesAvg":  423.2,
-                          "npxg":  19.8
+                          "headerGoals":  3,
+                          "outsideBoxGoals":  8,
+                          "cornersAvg":  5.8,
+                          "successfulCrossesAvg":  5,
+                          "successfulPassesAvg":  442.7,
+                          "npxg":  23.2
                       },
                       {
                           "teamId":  "ame",
@@ -534,25 +534,25 @@
                       },
                       {
                           "teamId":  "erz",
-                          "yellowCards":  17,
+                          "yellowCards":  18,
                           "redCards":  0,
                           "penaltiesWon":  0,
                           "penaltiesTotal":  0,
                           "goalsScored":  10,
-                          "goalsConceded":  18,
+                          "goalsConceded":  21,
                           "cleanSheets":  4,
-                          "possessionAvg":  43.9,
-                          "shotsOnTargetAvg":  3.2,
-                          "totalShotsAvg":  10.2,
+                          "possessionAvg":  42.8,
+                          "shotsOnTargetAvg":  2.9,
+                          "totalShotsAvg":  9.7,
                           "hitWoodwork":  3,
                           "saves":  3,
                           "freeKickGoals":  0,
                           "headerGoals":  4,
                           "outsideBoxGoals":  0,
-                          "cornersAvg":  3.5,
-                          "successfulCrossesAvg":  4.6,
-                          "successfulPassesAvg":  331.7,
-                          "npxg":  10
+                          "cornersAvg":  3.2,
+                          "successfulCrossesAvg":  4.2,
+                          "successfulPassesAvg":  323.6,
+                          "npxg":  10.1
                       },
                       {
                           "teamId":  "ts",
