@@ -2176,11 +2176,11 @@
         "awayName":  "Galatasaray",
         "awayColor":  "0xFFA50000",
         "homeScore":  0,
-        "awayScore":  0,
+        "awayScore":  1,
         "date":  "30 Kas 2026",
         "time":  "21:00",
         "status":  "LIVE",
-        "elapsed":  18,
+        "elapsed":  19,
         "homeRedCards":  0,
         "awayRedCards":  0
     },
