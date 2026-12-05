@@ -2328,11 +2328,11 @@
         "awayName":  "Fenerbahçe",
         "awayColor":  "0xFF002D72",
         "homeScore":  1,
-        "awayScore":  0,
+        "awayScore":  1,
         "date":  "5 Ara 2026",
         "time":  "19:00",
         "status":  "LIVE",
-        "elapsed":  58,
+        "elapsed":  60,
         "homeRedCards":  0,
         "awayRedCards":  0
     },
