@@ -2313,7 +2313,7 @@
         "date":  "6 Ara 2026",
         "time":  "16:00",
         "status":  "LIVE",
-        "elapsed":  79,
+        "elapsed":  81,
         "homeRedCards":  0,
         "awayRedCards":  0
     },
@@ -2347,11 +2347,11 @@
         "awayName":  "Samsunspor",
         "awayColor":  "0xFFD71920",
         "homeScore":  3,
-        "awayScore":  1,
+        "awayScore":  2,
         "date":  "6 Ara 2026",
         "time":  "16:00",
         "status":  "LIVE",
-        "elapsed":  76,
+        "elapsed":  78,
         "homeRedCards":  0,
         "awayRedCards":  0
     },
