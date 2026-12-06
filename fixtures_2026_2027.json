@@ -2290,11 +2290,11 @@
         "awayName":  "Kocaelispor",
         "awayColor":  "0xFF008000",
         "homeScore":  0,
-        "awayScore":  0,
+        "awayScore":  1,
         "date":  "6 Ara 2026",
         "time":  "13:30",
         "status":  "LIVE",
-        "elapsed":  56,
+        "elapsed":  57,
         "homeRedCards":  0,
         "awayRedCards":  0
     },
