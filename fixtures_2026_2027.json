@@ -2404,11 +2404,11 @@
         "awayName":  "Galatasaray",
         "awayColor":  "0xFFA50000",
         "homeScore":  0,
-        "awayScore":  0,
+        "awayScore":  1,
         "date":  "12 Ara 2026",
         "time":  "19:00",
         "status":  "LIVE",
-        "elapsed":  17,
+        "elapsed":  19,
         "homeRedCards":  0,
         "awayRedCards":  0
     },
