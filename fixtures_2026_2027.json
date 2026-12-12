@@ -2483,8 +2483,8 @@
         "awayScore":  1,
         "date":  "12 Ara 2026",
         "time":  "13:30",
-        "status":  "HALF_TIME",
-        "elapsed":  45,
+        "status":  "LIVE",
+        "elapsed":  47,
         "homeRedCards":  0,
         "awayRedCards":  0
     },
