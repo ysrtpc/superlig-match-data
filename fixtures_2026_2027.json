@@ -2423,7 +2423,7 @@
         "awayName":  "Beşiktaş",
         "awayColor":  "0xFF111111",
         "homeScore":  0,
-        "awayScore":  0,
+        "awayScore":  1,
         "date":  "14 Ara 2026",
         "time":  "20:00",
         "status":  "LIVE",
