@@ -2579,7 +2579,7 @@
         "date":  "18 Ara 2026",
         "time":  "20:00",
         "status":  "LIVE",
-        "elapsed":  14,
+        "elapsed":  15,
         "homeRedCards":  0,
         "awayRedCards":  0
     },
@@ -2631,12 +2631,12 @@
         "away":  "goz",
         "awayName":  "Göztepe",
         "awayColor":  "0xFFD4AC0D",
-        "homeScore":  2,
+        "homeScore":  3,
         "awayScore":  0,
         "date":  "18 Ara 2026",
         "time":  "20:00",
         "status":  "LIVE",
-        "elapsed":  14,
+        "elapsed":  15,
         "homeRedCards":  0,
         "awayRedCards":  0
     },
