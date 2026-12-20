@@ -2616,8 +2616,8 @@
         "awayScore":  0,
         "date":  "20 Ara 2026",
         "time":  "16:00",
-        "status":  "LIVE",
-        "elapsed":  48,
+        "status":  "HALF_TIME",
+        "elapsed":  45,
         "homeRedCards":  0,
         "awayRedCards":  0
     },
